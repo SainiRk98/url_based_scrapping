@@ -1,0 +1,58 @@
+{
+    "input_file": "input/urls_Input.csv",
+    "output_file": "output/collected_data.json",
+    "log_file": "logs/execution.log",
+    "url_column": "url",
+    "timeout": 30,
+    "request_delay": 2,
+    "headers": {
+        "User-Agent": "EnglishDataCollector/1.0"
+    },
+    "content_selectors": [
+    "#mw-content-text .mw-parser-output",
+    "#mw-content-text"
+],
+"exclude_selectors": [
+    "nav",
+    "header",
+    "footer",
+    "script",
+    "style",
+    "figure",
+    "img",
+    "figcaption",
+    "table",
+    ".ambox",
+    ".hatnote",
+    ".navbox",
+    ".sidebar",
+    ".infobox",
+    ".vertical-navbox",
+    ".thumb",
+    ".thumbcaption",
+    ".toc",
+    ".vector-toc",
+    ".vector-appearance",
+    ".mw-editsection",
+    ".reflist",
+    "sup.reference",
+    ".mw-cite-backlink",
+    ".metadata",
+    ".shortdescription"
+],
+"exclude_sections": [
+    "See also",
+    "References",
+    "Citations",
+    "Notes",
+    "Footnotes",
+    "Bibliography",
+    "Further reading",
+    "External links",
+    "Sources"
+],
+"extract_tags": [
+    "h1", "h2", "h3", "h4",
+    "h5", "h6", "p", "li"
+]
+} 
